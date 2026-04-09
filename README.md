@@ -10,3 +10,4 @@ A practice repo for learning Git and GitHub collaboration.
 - Git basics (commit, push, pull)
 - Branching and pull requests
 - Collaborative workflows
+- Stashing and undoing mistakes
